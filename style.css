@@ -1,0 +1,492 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #8f101b;
+  color: #fff;
+  font-family: "Noto Sans JP", sans-serif;
+  line-height: 1.8;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ナビゲーション */
+header {
+  background: #21090d;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+  font-size: 13px;
+}
+
+nav a:hover {
+  color: #ffb5b5;
+}
+
+/* 共通 */
+section {
+  padding: 85px 9%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-title span {
+  color: #ffb6b6;
+  font-size: 13px;
+  letter-spacing: 5px;
+  font-weight: bold;
+}
+
+.section-title h2 {
+  font-size: 34px;
+  margin-top: 8px;
+}
+
+.section-title p {
+  color: #f5dede;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* メインビジュアル */
+.hero {
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  background:
+    linear-gradient(rgba(45, 0, 5, 0.55), rgba(45, 0, 5, 0.85)),
+    url("https://e.usen.com/image/457c8882065723255775ff55385233c3a4b8c121.jpg")
+    center / cover no-repeat;
+}
+
+.hero-content {
+  padding: 30px;
+}
+
+.hero h1 {
+  font-size: clamp(40px, 8vw, 80px);
+  font-weight: 900;
+  letter-spacing: 8px;
+  text-shadow: 0 4px 20px #000;
+}
+
+.hero p {
+  margin-top: 18px;
+  font-size: 16px;
+  letter-spacing: 5px;
+}
+
+.hero-line {
+  width: 80px;
+  height: 3px;
+  background: #ffb6b6;
+  margin: 25px auto;
+}
+
+/* プロフィール */
+.about-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 8px;
+  display: block;
+}
+
+.about-text h3 {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  color: #f8e6e6;
+  margin-bottom: 15px;
+}
+
+.profile-list {
+  margin-top: 20px;
+  border-top: 1px solid rgba(255,255,255,.3);
+}
+
+.profile-list div {
+  display: flex;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255,255,255,.3);
+}
+
+.profile-list strong {
+  width: 120px;
+  flex-shrink: 0;
+}
+
+/* 魅力 */
+.attraction {
+  background: #650c16;
+}
+
+.attraction-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.attraction-card {
+  background: rgba(255,255,255,.08);
+  padding: 30px 24px;
+  border: 1px solid rgba(255,255,255,.18);
+  border-radius: 8px;
+}
+
+.attraction-card .number {
+  color: #ffaaaa;
+  font-size: 30px;
+  font-weight: 900;
+}
+
+.attraction-card h3 {
+  margin: 10px 0;
+  font-size: 20px;
+}
+
+.attraction-card p {
+  color: #f0dada;
+  font-size: 14px;
+}
+
+/* 代表曲 */
+.music-section {
+  background: #8f101b;
+}
+
+.music-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.music-card {
+  background: #fff;
+  color: #222;
+  border-radius: 8px;
+  overflow: hidden;
+  display: block;
+  transition: .3s;
+  cursor: pointer;
+}
+
+.music-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,.3);
+}
+
+.music-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+}
+
+.music-info {
+  padding: 16px;
+  text-align: center;
+}
+
+.music-info h3 {
+  font-size: 18px;
+}
+
+.music-info p {
+  color: #777;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.youtube-label {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 5px 12px;
+  border-radius: 20px;
+  background: #c91424;
+  color: #fff;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+/* フォトギャラリー */
+.gallery {
+  background: #650c16;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 6px;
+  transition: .3s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.03);
+}
+
+/* 実績 */
+.career-list {
+  max-width: 850px;
+  margin: auto;
+  border-left: 2px solid #ffb6b6;
+  padding-left: 30px;
+}
+
+.career-item {
+  position: relative;
+  padding-bottom: 30px;
+}
+
+.career-item::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  background: #ffb6b6;
+  border-radius: 50%;
+  position: absolute;
+  left: -37px;
+  top: 9px;
+}
+
+.career-item strong {
+  color: #ffb6b6;
+  font-size: 20px;
+}
+
+.career-item p {
+  color: #f5dddd;
+  margin-top: 5px;
+}
+
+/* 好きな理由 */
+.favorite {
+  background: #650c16;
+  text-align: center;
+}
+
+.favorite-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.favorite-content p {
+  color: #f5dddd;
+  margin-bottom: 18px;
+}
+
+.favorite-message {
+  font-size: 23px;
+  font-weight: bold;
+  margin-top: 30px;
+  color: #fff;
+}
+
+/* 公式リンク */
+.links {
+  text-align: center;
+}
+
+.link-button {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 28px;
+  border: 1px solid #fff;
+  border-radius: 30px;
+  transition: .3s;
+}
+
+.link-button:hover {
+  background: #fff;
+  color: #8f101b;
+}
+
+/* フッター */
+footer {
+  background: #21090d;
+  text-align: center;
+  padding: 30px;
+  font-size: 12px;
+  color: #d9bfc2;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 800px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav {
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  section {
+    padding: 60px 6%;
+  }
+
+  .about-container {
+    grid-template-columns: 1fr;
+  }
+
+  .attraction-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .music-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-grid img {
+    height: 220px;
+  }
+
+  .section-title h2 {
+    font-size: 27px;
+  }
+}
+
+@media (max-width: 400px) {
+  .music-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =================================
+   米津玄師 アルバムジャケット背景
+================================= */
+
+.album-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 25px;
+
+  padding: 30px;
+}
+
+/* アルバム画像 */
+.album-background img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  opacity: 0.13;
+  filter: grayscale(25%);
+
+  border-radius: 5px;
+}
+
+/* ページの文章を背景より前に表示 */
+body > header,
+body > section,
+body > footer {
+  position: relative;
+  z-index: 1;
+}
+
+/* 背景画像が透けて見えるようにする */
+.attraction,
+.gallery,
+.favorite {
+  background: rgba(101, 12, 22, 0.78);
+}
+
+.music-section {
+  background: rgba(143, 16, 27, 0.78);
+}
+
+/* スマートフォン対応 */
+@media (max-width: 800px) {
+  .album-background {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .album-background img {
+    opacity: 0.09;
+  }
+}
+
+@media (max-width: 400px) {
+  .album-background {
+    gap: 8px;
+    padding: 8px;
+  }
+}
